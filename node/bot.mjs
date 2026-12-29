@@ -1,3 +1,7 @@
+// Strategy recap, written by the entry's own build session:
+// slow moving-average crossover, confirmed over two straight cycles
+// before any order goes out, one symbol capped at a tenth of the
+// account, long-or-flat only, no leverage anywhere in the loop.
 // Live prediction market trading bot starter for predicted-predictions-week-01 (Node 22+, stdlib only).
 // Runs on your own machine/server during the seven-day race window, tagging every order
 // with client_order_id "mf1.<commit8>.<n>" for repo-to-tape attribution.
